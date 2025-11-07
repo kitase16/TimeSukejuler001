@@ -45,6 +45,12 @@ bool Erases(RecVec& v, record* r[],int n) {
 	return true;
 
 }
+bool Set(RecVec& v, auto lf, auto Setter) {
+	for (auto& o : v) {
+		if (lf(o)) { Setter(v,o); }
+	}
+	return true;
+}
 
 record& Get(RecVec& v, auto lf) {
 	for (auto& o : v) {
