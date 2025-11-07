@@ -45,9 +45,9 @@ bool Erases(RecVec& v, record* r[],int n) {
 	return true;
 
 }
-bool Set(RecVec& v, auto lf, auto Setter) {
+bool Set(RecVec& v, auto lf, auto Setter,const record& r) {
 	for (auto& o : v) {
-		if (lf(o)) { Setter(v,o); }
+		if (lf(o)) { Setter(v,o,r); }
 	}
 	return true;
 }
